@@ -25,7 +25,7 @@
 
 ## 📌 Summary
 
-Data Scientist with a strong mathematical background. Proficient in *Python*, *Machine Learning*, and *Power BI*, with proven experience building predictive models and developing dashboards to deliver data driven solutions. Seeking to apply technical and analytical skills to solve complex business problems.
+Data driven professional with strong analytical, problem solving, and reporting skills. Experienced in collecting, organizing, and interpreting data to identify trends, generate actionable insights, and support operational efficiency and informed decision making.
 
 ---
 
@@ -95,16 +95,24 @@ Data Scientist with a strong mathematical background. Proficient in *Python*, *M
 
 ## 📜 Certifications
 
-| Certification | Issuer | Date | Grade |
-|---------------|--------|------|-------|
-| Neural Network and Deep Learning | DeepLearning.AI | May 12, 2024 | 91.60% |
-| AI, Business & the Future of Work | University | Aug 11, 2024 | 86.42% |
-| Getting Started with Microsoft Excel | Coursera Project Network | June 18, 2025 | 85.71% |
-| Using Basic Formulas and Functions in Excel | Coursera Project Network | June 19, 2025 | 100% |
-| Introduction to Data Analysis using Excel | Coursera Project Network | Aug 11, 2024 | 100% |
-| Data Science Challenge | Coursera Project Network | Aug 11, 2024 | 74% |
+| # | Certification | Issuer | Date | Grade |
+|---|---------------|--------|------|-------|
+| 1 | Neural Networks and Deep Learning | DeepLearning.AI (via Coursera) | May 12, 2024 | 91.60% |
+| 2 | Getting Started with Microsoft Excel | Coursera Project Network | June 18, 2025 | 85.71% |
+| 3 | Using Basic Formulas and Functions in Microsoft Excel | Coursera Project Network | June 19, 2025 | 100% |
+| 4 | Introduction to Data Analysis using Microsoft Excel | Coursera Project Network | Aug 11, 2024 | 100% |
+| 5 | Data Science Challenge | Coursera | Apr 2026 | |
+| 6 | Perform Exploratory Data Analysis on Retail Data with Python | Coursera | Apr 2026 | |
+| 7 | Automize Monthly Report Creation with Power Automate | Coursera | Dec 2026 |  
+| 8 | Create PDF Balance Report using HTML, Excel & Power Automate | Coursera | Dec 2026 | |
+| 9 | Use Power Automate & SharePoint to Automate Invoice Sending | Coursera | Dec 2026 | |
+| 10 | Business Analysis & Process Management | Coursera | Dec 2026 | |
+| 11 | Getting Started in Google Analytics | Coursera | Dec 2026 | |
+| 12 | Create Charts and Dashboard using Google Sheets | Coursera | Dec 2026 | |
 
----
+
+--- 
+
 
 ## 🔬 Workshop
 
