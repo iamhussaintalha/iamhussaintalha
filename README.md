@@ -37,17 +37,6 @@ My experience spans operational data analysis, business reporting, dashboard dev
 
 I enjoy transforming raw data into meaningful insights, developing analytical solutions, automating repetitive tasks, and supporting data-driven decision-making.
 
-My academic background has provided me with a strong foundation in:
-
-- Statistical & Mathematical Analysis
-- Machine Learning & Deep Learning
-- Natural Language Processing (NLP)
-- Computer Vision
-- Data Analytics & Business Intelligence
-- Artificial Intelligence
-
-I'm particularly interested in Data Science, Artificial Intelligence, Business Analytics, and Process Automation.
-
 🚀 Always learning, building, and exploring new technologies!
 
 ---
