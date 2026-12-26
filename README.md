@@ -1,5 +1,4 @@
-<!-- ================= HEADER ================= -->
-
+<!-- Header -->
 <h1 align="center">Hi 👋, I'm Talha Hussain</h1>
 
 <h3 align="center">
@@ -7,30 +6,29 @@
 </h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/talha-hussain-a96029300" target="_blank">
+  <a href="https://www.linkedin.com/in/talha-hussain-a96029300">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://github.com/iamhussaintalha" target="_blank">
+  <a href="https://github.com/iamhussaintalha">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://www.kaggle.com/hussaintalha" target="_blank">
+  <a href="https://www.kaggle.com/hussaintalha">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle">
   </a>
-  <a href="https://iamhussaintalha.github.io" target="_blank">
+  <a href="https://iamhussaintalha.github.io">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://www.coursera.org/my-learning?myLearningTab=CERTIFICATES" target="_blank">
+  <a href="https://www.coursera.org/my-learning?myLearningTab=CERTIFICATES">
     <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera">
   </a>
 </p>
 
 <p align="center">
-  📍 Lahore, Pakistan | ✉️ iam.hussaintalha@gmail.com
+  📍 Lahore, Pakistan |
+  ✉️ iam.hussaintalha@gmail.com
 </p>
 
 ---
-
-<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
@@ -43,8 +41,6 @@ I enjoy transforming raw data into meaningful insights, developing analytical so
 🚀 Always learning, building, and exploring new technologies!
 
 ---
-
-<!-- ================= EXPERIENCE ================= -->
 
 ## 💼 Work Experience
 
@@ -85,8 +81,6 @@ I enjoy transforming raw data into meaningful insights, developing analytical so
 
 ---
 
-<!-- ================= EDUCATION ================= -->
-
 ## 🎓 Education
 
 | Degree | Institution | Duration | Grade |
@@ -103,27 +97,113 @@ Conducted a comparative evaluation of deep learning architectures and convolutio
 
 ### 📚 Relevant Coursework
 
-- **MS Data Science:** Machine Learning, Deep Learning, Statistical & Mathematical Methods for Data Science, NLP, Big Data Analytics, Computer Vision, Modern Information Retrieval, Research Methodology.
-- **MSc Mathematics:** Numerical Analysis, Quantitative Methods and Decision Theory, Programming Language for Mathematics, Linear Algebra, Number Theory.
+**MS Data Science:**
+- Machine Learning
+- Deep Learning
+- Statistical & Mathematical Methods for Data Science
+- Natural Language Processing (NLP)
+- Big Data Analytics
+- Computer Vision
+- Modern Information Retrieval
+- Research Methodology
+
+**MSc Mathematics:**
+- Numerical Analysis
+- Quantitative Methods and Decision Theory
+- Programming Language for Mathematics
+- Linear Algebra
+- Number Theory
 
 ---
-
-<!-- ================= TECHNICAL SKILLS ================= -->
 
 ## 🛠️ Technical Skills
 
-| Category | Skills |
-|---|---|
-| 📊 **Data Analytics & BI** | Excel, Power BI, EDA, Data Cleaning, Data Visualization, Statistical Analysis, KPI Monitoring |
-| 💻 **Programming & Tools** | Python, Jupyter Notebook, Google Colab, Git, GitHub, VS Code, HTML |
-| 🤖 **AI & Machine Learning** | Machine Learning, Deep Learning, Neural Networks, CNN, LSTM, GRU, NLP, Computer Vision, Sentiment Analysis |
-| ⚙️ **Automation & Business** | Power Automate, SharePoint, Workflow Automation, Automated Reporting, PDF Generation, Business Analysis, Process Management |
-| 📁 **Microsoft & Google Suite** | Excel, Word, PowerPoint, Outlook, Google Sheets, Docs, Slides, Forms |
-| 🏢 **Professional Skills** | Analytical Thinking, Problem Solving, Reporting, Documentation, Data Management, Compliance Monitoring, Stakeholder Communication, Project Coordination |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Data Analytics & BI
+- Microsoft Excel
+- Power BI
+- Exploratory Data Analysis
+- Data Cleaning & Preprocessing
+- Statistical Analysis
+- Data Visualization
+- Dashboard Development
+- KPI Monitoring
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Programming & Tools
+- Python
+- Jupyter Notebook
+- Google Colab
+- Git & GitHub
+- Visual Studio Code
+- HTML
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & Machine Learning
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- CNN
+- LSTM & GRU
+- NLP
+- Computer Vision
+- Sentiment Analysis
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Automation & Business
+- Power Automate
+- SharePoint
+- Workflow Automation
+- Automated Reporting
+- PDF Report Generation
+- Business Analysis
+- Process Management
+- Process Improvement
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📁 Microsoft & Google Workspace
+- Microsoft Excel
+- Word & PowerPoint
+- Microsoft Outlook
+- Google Sheets
+- Google Docs
+- Google Slides
+- Google Forms
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 Professional Skills
+- Analytical Thinking
+- Problem Solving
+- Reporting & Documentation
+- Data Management
+- Compliance Monitoring
+- Stakeholder Communication
+- Project Coordination
+
+</td>
+</tr>
+</table>
 
 ---
-
-<!-- ================= PROJECTS ================= -->
 
 ## 📁 Featured Projects
 
@@ -176,16 +256,14 @@ Conducted a comparative evaluation of deep learning architectures and convolutio
 
 ---
 
-<!-- ================= CERTIFICATIONS ================= -->
-
 ## 📜 Certifications
 
 | # | Certification | Issuer | Date |
 |---|---|---|---|
-| 1 | Neural Networks and Deep Learning | DeepLearning.AI / Coursera | May 2024 |
-| 2 | Getting Started with Microsoft Excel | Coursera Project Network | June 2025 |
-| 3 | Using Basic Formulas and Functions in Microsoft Excel | Coursera Project Network | June 2025 |
-| 4 | Introduction to Data Analysis using Microsoft Excel | Coursera Project Network | Aug 2024 |
+| 1 | Neural Networks and Deep Learning | Coursera | May 2024 |
+| 2 | Getting Started with Microsoft Excel | Coursera | June 2025 |
+| 3 | Using Basic Formulas and Functions in Microsoft Excel | Coursera | June 2025 |
+| 4 | Introduction to Data Analysis using Microsoft Excel | Coursera | Aug 2024 |
 | 5 | Data Science Challenge | Coursera | Apr 2026 |
 | 6 | Perform Exploratory Data Analysis on Retail Data with Python | Coursera | Apr 2026 |
 | 7 | Automize Monthly Report Creation with Power Automate | Coursera | Dec 2026 |
@@ -197,19 +275,19 @@ Conducted a comparative evaluation of deep learning architectures and convolutio
 
 ---
 
-<!-- ================= WORKSHOP ================= -->
-
 ## 🔬 Workshops & Training
 
 **Deep Learning Models for Image Recognition and Dynamical Simulation**
 
 Department of Mathematics, Government College University, Faisalabad.
 
-📅 June 19–20, 2023 | Two-day intensive workshop
+📅 June 19–20, 2023
+
+- Participated in a two-day intensive workshop.
+- Explored deep learning models and image recognition techniques.
+- Gained exposure to dynamical simulation and computational methods.
 
 ---
-
-<!-- ================= HONORS ================= -->
 
 ## 🏆 Honors & Awards
 
@@ -223,13 +301,11 @@ Recognized for outstanding organizational contributions, event coordination, and
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://iamhussaintalha.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/Personal_Portfolio-Visit_My_Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/talha-hussain-a96029300">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white">
