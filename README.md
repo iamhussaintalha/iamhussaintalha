@@ -297,22 +297,7 @@ Recognized for outstanding organizational contributions, event coordination, and
 
 ---
 
-## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://iamhussaintalha.github.io">
-    <img src="https://img.shields.io/badge/Personal_Portfolio-Visit_My_Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/talha-hussain-a96029300">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://github.com/iamhussaintalha">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://www.kaggle.com/hussaintalha">
-    <img src="https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
-  </a>
-</p>
 
 <p align="center">
   💡 Transforming Data into Insights, Ideas into Solutions!
