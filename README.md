@@ -1,7 +1,7 @@
 <!-- Header -->
 <h1 align="center">Hi 👋, I'm Talha Hussain</h1>
 <h3 align="center">
-  Data Analyst | Data Scientist | Mathematician | AI & Automation Enthusiast
+  Data Analyst | Data Scientist | Mathematician 
 </h3>
 
 <p align="center">
