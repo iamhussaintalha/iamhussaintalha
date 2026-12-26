@@ -32,15 +32,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a data professional with a background in Mathematics and Data Science, passionate about solving practical problems through data, technology, and analytical thinking.
-
-My experience spans operational data analysis, business reporting, dashboard development, workflow automation, and process improvement across waste management, apparel, and game development industries.
-
-I enjoy transforming raw data into meaningful insights, developing analytical solutions, automating repetitive tasks, and supporting data-driven decision-making.
-
-🚀 Always learning, building, and exploring new technologies!
-
----
+*I'm a data professional with a background in Mathematics and Data Science, and I enjoy solving practical problems with data, technology and clear thinking.
+My experience covers operational data analysis, dashboard development, reporting and process improvement across waste management, apparel and game development. I like understanding how things work, finding where they can work better and turning findings into useful action.
+My studies have given me a strong foundation in statistics, machine learning, deep learning, natural language processing and computer vision. I also work with Excel, Power BI, Python, Power Automate and SharePoint to analyze information and automate routine tasks.
+I'm open to opportunities in data, AI, automation and business operations where I can learn, contribute and grow. Let's connect.
+---*
 
 ## 💼 Work Experience
 
