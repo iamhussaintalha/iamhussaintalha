@@ -1,7 +1,9 @@
-<!-- Header -->
+<!-- ================= HEADER ================= -->
+
 <h1 align="center">Hi 👋, I'm Talha Hussain</h1>
+
 <h3 align="center">
-  Data Analyst | Data Scientist | Mathematician 
+  Data Analyst | Data Scientist | Mathematician
 </h3>
 
 <p align="center">
@@ -23,11 +25,12 @@
 </p>
 
 <p align="center">
-  📍 Lahore, Pakistan |
-  ✉️ iam.hussaintalha@gmail.com
+  📍 Lahore, Pakistan | ✉️ iam.hussaintalha@gmail.com
 </p>
 
 ---
+
+<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
@@ -40,6 +43,8 @@ I enjoy transforming raw data into meaningful insights, developing analytical so
 🚀 Always learning, building, and exploring new technologies!
 
 ---
+
+<!-- ================= EXPERIENCE ================= -->
 
 ## 💼 Work Experience
 
@@ -80,6 +85,8 @@ I enjoy transforming raw data into meaningful insights, developing analytical so
 
 ---
 
+<!-- ================= EDUCATION ================= -->
+
 ## 🎓 Education
 
 | Degree | Institution | Duration | Grade |
@@ -96,87 +103,27 @@ Conducted a comparative evaluation of deep learning architectures and convolutio
 
 ### 📚 Relevant Coursework
 
-**MS Data Science:**
-- Machine Learning
-- Deep Learning
-- Statistical & Mathematical Methods for Data Science
-- Natural Language Processing (NLP)
-- Big Data Analytics
-- Computer Vision
-- Modern Information Retrieval
-- Research Methodology
-
-**MSc Mathematics:**
-- Numerical Analysis
-- Quantitative Methods and Decision Theory
-- Programming Language for Mathematics
-- Linear Algebra
-- Number Theory
+- **MS Data Science:** Machine Learning, Deep Learning, Statistical & Mathematical Methods for Data Science, NLP, Big Data Analytics, Computer Vision, Modern Information Retrieval, Research Methodology.
+- **MSc Mathematics:** Numerical Analysis, Quantitative Methods and Decision Theory, Programming Language for Mathematics, Linear Algebra, Number Theory.
 
 ---
+
+<!-- ================= TECHNICAL SKILLS ================= -->
 
 ## 🛠️ Technical Skills
 
-### 📊 Data Analytics & Business Intelligence
-- Exploratory Data Analysis (EDA)
-- Statistical Analysis
-- Data Cleaning & Preprocessing
-- Data Visualization
-- Dashboard Development
-- Business Intelligence
-- KPI Monitoring
-- Microsoft Power BI
-- Microsoft Excel
-
-### 💻 Programming & Development
-- Python
-- Jupyter Notebook
-- Google Colab
-- Git & GitHub
-- Visual Studio Code
-- HTML
-
-### 🤖 Artificial Intelligence & Machine Learning
-- Machine Learning
-- Deep Learning
-- Neural Networks
-- Convolutional Neural Networks (CNN)
-- Long Short-Term Memory (LSTM)
-- Gated Recurrent Units (GRU)
-- Natural Language Processing (NLP)
-- Computer Vision
-- Sentiment Analysis
-
-### ⚙️ Automation & Business Operations
-- Microsoft Power Automate
-- SharePoint
-- Workflow Automation
-- Automated Reporting
-- PDF Report Generation
-- Business Analysis
-- Process Management
-- Process Improvement
-
-### 📁 Microsoft & Google Workspace
-- Microsoft Excel
-- Microsoft Word
-- Microsoft PowerPoint
-- Microsoft Outlook
-- Google Sheets
-- Google Docs
-- Google Slides
-- Google Forms
-
-### 🏢 Professional Skills
-- Analytical & Critical Thinking
-- Problem Solving
-- Reporting & Documentation
-- Data Management
-- Compliance Monitoring
-- Stakeholder Communication
-- Project Coordination
+| Category | Skills |
+|---|---|
+| 📊 **Data Analytics & BI** | Excel, Power BI, EDA, Data Cleaning, Data Visualization, Statistical Analysis, KPI Monitoring |
+| 💻 **Programming & Tools** | Python, Jupyter Notebook, Google Colab, Git, GitHub, VS Code, HTML |
+| 🤖 **AI & Machine Learning** | Machine Learning, Deep Learning, Neural Networks, CNN, LSTM, GRU, NLP, Computer Vision, Sentiment Analysis |
+| ⚙️ **Automation & Business** | Power Automate, SharePoint, Workflow Automation, Automated Reporting, PDF Generation, Business Analysis, Process Management |
+| 📁 **Microsoft & Google Suite** | Excel, Word, PowerPoint, Outlook, Google Sheets, Docs, Slides, Forms |
+| 🏢 **Professional Skills** | Analytical Thinking, Problem Solving, Reporting, Documentation, Data Management, Compliance Monitoring, Stakeholder Communication, Project Coordination |
 
 ---
+
+<!-- ================= PROJECTS ================= -->
 
 ## 📁 Featured Projects
 
@@ -229,6 +176,8 @@ Conducted a comparative evaluation of deep learning architectures and convolutio
 
 ---
 
+<!-- ================= CERTIFICATIONS ================= -->
+
 ## 📜 Certifications
 
 | # | Certification | Issuer | Date |
@@ -248,19 +197,19 @@ Conducted a comparative evaluation of deep learning architectures and convolutio
 
 ---
 
+<!-- ================= WORKSHOP ================= -->
+
 ## 🔬 Workshops & Training
 
 **Deep Learning Models for Image Recognition and Dynamical Simulation**
 
 Department of Mathematics, Government College University, Faisalabad.
 
-📅 June 19–20, 2023
-
-- Participated in a two-day intensive workshop.
-- Explored deep learning models and image recognition techniques.
-- Gained exposure to dynamical simulation and computational methods.
+📅 June 19–20, 2023 | Two-day intensive workshop
 
 ---
+
+<!-- ================= HONORS ================= -->
 
 ## 🏆 Honors & Awards
 
@@ -274,11 +223,13 @@ Recognized for outstanding organizational contributions, event coordination, and
 
 ---
 
+<!-- ================= CONNECT ================= -->
+
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://iamhussaintalha.github.io">
-    <img src="https://img.shields.io/badge/Personal_Portfolio-Visit_My_Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/talha-hussain-a96029300">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white">
